@@ -8,6 +8,11 @@ Each time you can either climb 1 or 2 steps. In how many distinct ways can you c
 # include <bits/stdc++.h>
 using namespace std ;
 
+int climbStairs (int n ){
+
+
+}
+
 int main () {
 
     return 0 ;
